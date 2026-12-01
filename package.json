@@ -1,0 +1,15 @@
+{
+  "name": "j03-nodejs-app-ci",
+  "version": "1.0.0",
+  "description": "Sample Node.js application for Jenkins CI pipeline",
+  "main": "src/pricing.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.js",
+    "build": "esbuild src/pricing.js --bundle --platform=node --minify --outfile=dist/bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0"
+  }
+}
